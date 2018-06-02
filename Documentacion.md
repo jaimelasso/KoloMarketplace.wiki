@@ -1,5 +1,5 @@
 Lenguaje de programación
-•	Java
+* Java
 
 Entorno de Desarrollo
 •	Netbeans 
