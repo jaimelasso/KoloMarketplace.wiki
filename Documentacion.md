@@ -22,7 +22,7 @@ Esta capa permite crear tablas con sus respectivas columnas, y estarán directam
 ### * * Persistencia: 
 Esta capa permite manipular la información ya sea para Crear, Consultar, Actualizar, Eliminar, por medio del EntityManager que es el que nos ayuda a administrar la entidad.
 
-### * Controlador: 
+## Controlador: 
 Permite la comunicación adecuada de diferentes peticiones y respuestas entre el modelo y la vista.
 
 ### * * DTO: 
@@ -32,7 +32,9 @@ Esta capa coordina los llamados del API REST además de ser el intermediario y c
 ### * * Recursos: 
 Esta capa permite la transacción web utilizando el estilo estructural REST Y por medio de verbos indica acción sobre un recurso específico GET, POST, PUT Y DELETE.
 
-### * Vista: Permite la interacción de usuario con la aplicación
+## Vista: 
+Permite la interacción de usuario con la aplicación
+
 Tecnologías Utilizadas
 * HTML 5
 * JQUERY
