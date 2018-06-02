@@ -11,7 +11,7 @@ Es un espacio donde podemos alojar nuestra aplicación e ir guardando nuestros a
 Repositorio utilizado GITHUB
 Url: https://github.com/jaimelasso/KoloMarketplace.git
 
-### Patrón Arquitectónico MVC Modelo Vista Controlador.
+# Patrón Arquitectónico MVC Modelo Vista Controlador.
 
 En el modelo se utilizó el framework de java JPA para el manejo de datos relacionales
 ## Modelo: 
